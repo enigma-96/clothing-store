@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /admin-keys
+Disallow: /sensitive-data.txt
+Disallow: /backup/db.sql
+Disallow: /config/secrets.json
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /.env
+Disallow: /.git/HEAD
+Disallow: /aws-keys.xml
+Disallow: /phpmyadmin/
+Disallow: /console/
+Disallow: /shell/
